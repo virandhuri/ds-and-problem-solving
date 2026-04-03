@@ -1,43 +1,107 @@
-#int() used to convert integer
+mylist =["soham","moreshwar","tushar","haldankar","sanjiv",77,"nana",60.52,"soham"]
 
-print(int(3.14))
-# print(int(10+5j))
-print(int(True))#=1
-print(int(False))#=0
-#print(int("4.22"))
-print(int("4"))
+print(mylist)
+# print(type(mylist))
+# print(mylist[0])
+# print(mylist[1])
+# print(mylist[2])
+# print(mylist[-1])
+# print(mylist[2:5])
+# print(mylist[:5])
+# print(mylist[1:])
+# print(mylist[1:8:2])
+# print(mylist[:])
+# print(mylist[::-1])
 
-#float() used to convert
-print(float(3))#3.0
-#print(float(50+2j))
-print(float(True))# 1.0
-print(float(False))# 0.0
-print(float(4.22))#floating point number
-print(float("4"))
-# print(float("name"))
+# mylist[2]="vishnu"
+# print(mylist)
 
-#complex() used to convert
+# if "tushar" in mylist:
+#     print("yes tushar is avilable")
+# else:
+#     print("tushar not avilable")
 
-print(complex(3))
-print(complex(12.5))
-print(complex(True))
-print(complex(False))
-print(complex("5.6"))
-print(complex("5"))
-# print(complex("name"))
-print(complex(5,-3))
-print(complex(True,False))
+# mylist.append('shankar')
+# mylist.append('omprakash')
+# print(mylist)
 
-#bool() is used to convert
+# mylist.insert(1,"vishwanath")
+# print(mylist)
 
-print(bool(0))#False
-print(bool(15))#True
-print(bool(3.14))#True
-print(bool(0.0))#False
-print(bool(1+2j))#True
-print(bool(0+0j))#False
-print(bool(-1))#True
-print(bool(False))#False
-print(bool(True))#True
-print(bool())#False
-#print(bool("soham"))#False
+# mylist.remove("soham")
+# print(mylist)
+
+# newlist = mylist.copy() #cloning
+# print(newlist)
+
+# mylist =[['soham','palav'],['85,56'],[440022,"yyy"]]
+# print("example of multidimensional list:")
+# print(mylist)
+# #print(mylist[row][col])
+# print(mylist[0][0])
+# print(mylist[0][1])
+# print(mylist[1][0])
+# print(mylist[2][0])
+# print(mylist[2][1])
+
+# list1=["soham","palav"]
+# print(list1*2)
+
+# list2=[50,20,25]
+# print(list1+list2)
+
+# list2=[50,25.50,'soham']
+# # del list2
+# del list2[2]
+# print(list2)
+
+# list2=[50,25.50,'soham']
+# #del list2
+# list2.clear()
+# print(list2)
+
+# name="soham"
+# print(name)
+# myname=list(name)
+# print(myname)
+
+# mylist = [40,30,20,10]
+# mylist.reverse()
+# print(mylist)
+
+#sorting example
+# mylist = [44,22,77,0,9,88]
+# mylist.sort()
+# print(mylist)
+
+#list alising
+# mylist=[44,22,77,0,9,88]
+# newlist = mylist
+
+# print(id(mylist))
+# print(id(newlist))
+# mylist[0]="soham"
+# print(mylist)
+# print(newlist)
+
+#MCQ
+#1
+# arr=[[1,2,3,4],
+#      [4,5,6,7],
+#      [8,9,10,11],
+#      [12,13,14,15]]
+# for i in range(0,4):
+#     print(arr[i].pop())
+#2
+# arr = [1,2,3,4,5,6]
+# for i in range(1,6):
+#     arr[i-1] = arr[i]
+# for i in range(0,6):
+#     print(arr[i],end = "")
+#3
+# a=[1,2,3,4,5,6,7,8,9]
+# a[::2]=10,20,30,40,50,60
+# print(a)
+
+a=[1,2,3,4,5]
+print(a[3:0:-1])

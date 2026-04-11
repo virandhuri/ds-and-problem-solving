@@ -1,0 +1,5 @@
+studentID,rollno,name,mobileno
+101,34,soham,7447511459
+studentID,rollno,name,mobileno,email,marks1,marks2,marks3,total,percentage,result
+studentID,rollno,name,mobileno,email,marks1,marks2,marks3,total,percentage,result
+101,34,soham,7447511459,palavsoham34@gmail.com,60,60,80,200,66.66666666666667,pass
